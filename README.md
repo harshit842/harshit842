@@ -9,7 +9,7 @@ I'm Harshit Kumar Yadav
 
 ## 🛠️ Skills
 
-*L*anguages:** C, Python, SQL
+**Languages:** C, Python, SQL
 - **Core:** Data Structures & Algorithms, DBMS
 - **Data Science:** Python, Data Analysis, Machine Learning
 - **Tools:** Git, GitHub, VS Code
