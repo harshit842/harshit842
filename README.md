@@ -1,16 +1,45 @@
-## Hi there 👋
+I'm Harshit Kumar Yadav
 
-<!--
-**harshit842/harshit842** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech CSE — Data Science  
+💻 C | Python | SQL  
+📊 Interested in Data Science & Machine Learning  
+🚀 Building projects and solving DSA problems
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Skills
+
+*L*anguages:** C, Python, SQL
+- **Core:** Data Structures & Algorithms, DBMS
+- **Data Science:** Python, Data Analysis, Machine Learning
+- **Tools:** Git, GitHub, VS Code
+
+## 📌 Featured Projects
+
+🔹 **Student Management DBMS**  
+A database project for managing student records using SQL.
+
+🔹 **Brain Tumor Detection**  
+Machine Learning project using Python.
+
+🔹 **DSA in C**  
+My practice and solutions for Data Structures & Algorithms.
+
+---
+
+## 📚 Currently Learning
+
+- Machine Learning
+- Data Structures & Algorithms
+- Data Science
+- Python
+
+---
+
+## 🎯 2026 Goals
+
+- Build strong DSA fundamentals
+- Complete Machine Learning projects
+- Improve Python & SQL
+- Maintain consistent GitHub contributions
+
