@@ -46,6 +46,7 @@
 
 | Project | Tech Stack | Description |
 | :--- | :--- | :--- |
+| **[Credit Card Fraud Detection](https://github.com/harshit842/Credit-Card-Fraud-Detection)** | Python, Machine Learning, Pandas, Scikit-Learn | ML-based fraud detection pipeline built with data preprocessing, Jupyter notebooks, and trained classification models. |
 | **[Student Management DBMS](https://github.com/harshit842/student-management-dbms)** | Python, SQL | Database project for storing, updating, and managing student records efficiently. |
 | **Brain Tumor Detection** | Python, Machine Learning | Medical image analysis and tumor detection model built using Python & ML. |
 | **DSA in C** | C | Practice problems and structured solutions for Data Structures & Algorithms. |
