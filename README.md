@@ -32,17 +32,50 @@
 ### 🛠️ Tech Stack & Tools
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=py,mysql,c,sklearn,linux,git,github,vscode&theme=dark" />
+  <a href="https://github.com/harshit842?tab=repositories&language=python" target="_blank" title="Python Projects">
+    <img src="https://skillicons.dev/icons?i=py&theme=dark" />
+  </a>
+  <a href="https://github.com/harshit842/student-management-dbms" target="_blank" title="MySQL & DBMS Project">
+    <img src="https://skillicons.dev/icons?i=mysql&theme=dark" />
+  </a>
+  <a href="https://github.com/harshit842?tab=repositories&language=c" target="_blank" title="C & DSA Projects">
+    <img src="https://skillicons.dev/icons?i=c&theme=dark" />
+  </a>
+  <a href="https://github.com/harshit842/Credit-Card-Fraud-Detection" target="_blank" title="Scikit-Learn ML Project">
+    <img src="https://skillicons.dev/icons?i=sklearn&theme=dark" />
+  </a>
+  <a href="https://www.redhat.com/en/topics/linux" target="_blank" title="Linux (Red Hat)">
+    <img src="https://skillicons.dev/icons?i=linux&theme=dark" />
+  </a>
+  <a href="https://git-scm.com/" target="_blank" title="Git">
+    <img src="https://skillicons.dev/icons?i=git&theme=dark" />
+  </a>
+  <a href="https://github.com/harshit842?tab=repositories" target="_blank" title="My GitHub Repositories">
+    <img src="https://skillicons.dev/icons?i=github&theme=dark" />
+  </a>
+  <a href="https://code.visualstudio.com/" target="_blank" title="VS Code">
+    <img src="https://skillicons.dev/icons?i=vscode&theme=dark" />
+  </a>
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-  <img src="https://img.shields.io/badge/Machine_Learning-4338CA?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Data_Analytics-0F172A?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/DSA_%26_DBMS-1E1B4B?style=for-the-badge" />
+  <a href="https://github.com/harshit842/Credit-Card-Fraud-Detection" target="_blank">
+    <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+  </a>
+  <a href="https://github.com/harshit842/Credit-Card-Fraud-Detection" target="_blank">
+    <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+  </a>
+  <a href="https://github.com/harshit842/Credit-Card-Fraud-Detection" target="_blank">
+    <img src="https://img.shields.io/badge/Machine_Learning-4338CA?style=for-the-badge" />
+  </a>
+  <a href="https://github.com/harshit842?tab=repositories&language=python" target="_blank">
+    <img src="https://img.shields.io/badge/Data_Analytics-0F172A?style=for-the-badge" />
+  </a>
+  <a href="https://github.com/harshit842/student-management-dbms" target="_blank">
+    <img src="https://img.shields.io/badge/DSA_%26_DBMS-1E1B4B?style=for-the-badge" />
+  </a>
 </div>
 
 ---
