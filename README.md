@@ -1,36 +1,65 @@
-<!-- Dark Neon Header -->
-<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=2,12,20&height=160&section=header&text=HARSHIT%20KUMAR%20YADAV&fontSize=38&fontColor=ffffff&fontAlignY=42&desc=Data%20Science%20%E2%80%A2%20Machine%20Learning%20%E2%80%A2%20Python%20%E2%80%A2%20SQL&descAlignY=68&descSize=15&animation=fadeIn" />
-</div>
+<h2 align="left">Harshit Kumar Yadav</h2>
 
-<div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1000&color=38BDF8&center=true&vCenter=true&width=520&lines=%3E_Turning+raw+data+into+insights;%3E_Building+ML+%26+DBMS+projects;%3E_Solving+DSA+in+C+%26+Python;%3E_Open+for+Data+Science+%2F+Python+Internships" alt="Typing SVG" />
-  </a>
-</div>
+<p align="left">
+  B.Tech CSE (Data Science) at Galgotias University • Diploma in Electronics Engineering (8.05 CGPA)<br/>
+  Building practical projects in <b>Python, SQL, and Machine Learning</b>, and practicing <b>DSA</b>.
+</p>
 
-<p align="center">
+<p align="left">
   <a href="https://www.linkedin.com/in/harshit-kumar-yadav" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=38BDF8" />
+    <img src="https://img.shields.io/badge/LinkedIn-111827?style=flat-square&logo=linkedin&logoColor=white" />
   </a>
   <a href="mailto:kumarharshit5677@gmail.com">
-    <img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=F43F5E" />
+    <img src="https://img.shields.io/badge/Email-111827?style=flat-square&logo=gmail&logoColor=white" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=harshit842&label=PROFILE%20VIEWS&color=0D1117&style=for-the-badge" />
 </p>
 
 ---
 
-### `>_` about_me.py
+### Tech Stack
 
-```python
-class HarshitKumarYadav:
-    def __init__(self):
-        self.education = [
-            "B.Tech CSE (Data Science) — Galgotias University",
-            "Diploma in Electronics Engineering (8.05 CGPA)"
-        ]
-        self.languages = ["Python", "SQL", "C"]
-        self.focus = ["Machine Learning", "Data Analytics", "DBMS", "DSA"]
-        self.tools = ["Pandas", "NumPy", "Scikit-Learn", "MySQL", "Linux (Red Hat)", "Git"]
-        self.status = "Open to Data Science / Data Analyst / Python Internships"
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=py,mysql,c,sklearn,linux,git,github,vscode&theme=light" />
+</p>
+
+`Python` · `SQL` · `C` · `Pandas` · `NumPy` · `Scikit-Learn` · `MySQL` · `Linux (Red Hat)` · `Git`
+
+---
+
+### Selected Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/harshit842/Credit-Card-Fraud-Detection">Credit Card Fraud Detection</a></b><br/><br/>
+      ML-based fraud detection pipeline with data preprocessing, Jupyter notebooks, and trained classification models.<br/><br/>
+      <code>Python</code> <code>Pandas</code> <code>Scikit-Learn</code>
+    </td>
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/harshit842/student-management-dbms">Student Management DBMS</a></b><br/><br/>
+      Database-driven application to store, update, delete, and manage student records efficiently.<br/><br/>
+      <code>Python</code> <code>MySQL</code> <code>DBMS</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <b>Brain Tumor Detection</b><br/><br/>
+      Medical image analysis and tumor detection model built using Python and Machine Learning techniques.<br/><br/>
+      <code>Python</code> <code>Machine Learning</code>
+    </td>
+    <td width="50%" valign="top">
+      <b>DSA in C</b><br/><br/>
+      Structured implementations and problem-solving practice for Data Structures & Algorithms.<br/><br/>
+      <code>C</code> <code>DSA</code>
+    </td>
+  </tr>
+</table>
+
+---
+
+### Activity
+
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=harshit842&show_icons=true&hide_border=true&bg_color=00000000&title_color=111827&text_color=4B5563&icon_color=111827" height="150" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=harshit842&layout=compact&hide_border=true&bg_color=00000000&title_color=111827&text_color=4B5563" height="150" />
+</p>
